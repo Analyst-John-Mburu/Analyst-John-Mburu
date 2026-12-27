@@ -104,8 +104,8 @@ I am a data analyst and full-stack developer with a BSc in Applied Statistics wi
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Analyst-John-Mburu&show_icons=true&count_private=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=Analyst-John-Mburu&theme=radical" alt="GitHub Streak" />
+  <img src="./assets/stats.svg" alt="GitHub Stats" />
+  <img src="./assets/streak.svg" alt="GitHub Streak" />
 </div>
 
 ## 🤝 Let's Connect

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub stats" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<rect x=".5" y=".5" width="494" height="194" rx="4.5" fill="#141321" stroke="#e4e2e2" stroke-opacity=".3"/>
+<text x="25" y="36" font-size="18" fill="#fe428e" font-weight="600">John Mburu's GitHub Stats</text>
+<text x="25" y="68" font-size="14" fill="#a9fef7" >Total contributions</text>
+<text x="470" y="68" font-size="14" fill="#f8d847" font-weight="700" text-anchor="end">1,023</text>
+<text x="25" y="93" font-size="14" fill="#a9fef7" >Contributions in 2026</text>
+<text x="470" y="93" font-size="14" fill="#f8d847" font-weight="700" text-anchor="end">946</text>
+<text x="25" y="118" font-size="14" fill="#a9fef7" >Contributions in the last 30 days</text>
+<text x="470" y="118" font-size="14" fill="#f8d847" font-weight="700" text-anchor="end">121</text>
+<text x="25" y="143" font-size="14" fill="#a9fef7" >Days with contributions</text>
+<text x="470" y="143" font-size="14" fill="#f8d847" font-weight="700" text-anchor="end">114</text>
+<text x="25" y="168" font-size="14" fill="#a9fef7" >Public repositories</text>
+<text x="470" y="168" font-size="14" fill="#f8d847" font-weight="700" text-anchor="end">16</text>
+</svg>
