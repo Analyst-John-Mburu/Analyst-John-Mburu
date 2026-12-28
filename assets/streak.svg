@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub streak" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
 <rect x=".5" y=".5" width="494" height="194" rx="4.5" fill="#141321" stroke="#e4e2e2" stroke-opacity=".3"/>
 <path d="M165 28V170M330 28V170" stroke="#e4e2e2" stroke-opacity=".6"/>
-<text x="82.5" y="80" font-size="28" fill="#fe428e" font-weight="700" text-anchor="middle">1,024</text>
+<text x="82.5" y="80" font-size="28" fill="#fe428e" font-weight="700" text-anchor="middle">1,584</text>
 <text x="82.5" y="115" font-size="14" fill="#fe428e" text-anchor="middle">Total Contributions</text>
 <text x="82.5" y="145" font-size="12" fill="#a9fef7" text-anchor="middle">Feb 2, 2024 - Present</text>
 <circle cx="247.5" cy="71" r="40" fill="none" stroke="#fe428e" stroke-width="5"/>
